@@ -1,4 +1,4 @@
-> As part of creating a component, what should I consider?
+> As part of creating/changing a component, what should I consider?
 
 **Accessibility:** 
 * Font sizes
