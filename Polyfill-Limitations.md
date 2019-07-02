@@ -1,4 +1,3 @@
-# Polyfill Limitations
 This is an incomplete list of limitations that we should watch out for, as long as we support IE11.
 
 ### ShadyCSS
