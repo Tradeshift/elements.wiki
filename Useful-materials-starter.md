@@ -1,2 +1,3 @@
+- [`CSS variables`](https://www.freecodecamp.org/news/everything-you-need-to-know-about-css-variables-c74d922ea855/)
 - [`lit-element`](https://lit-element.polymer-project.org/)
 - [`lit-html`](https://lit-html.polymer-project.org/)
