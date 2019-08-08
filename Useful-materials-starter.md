@@ -2,3 +2,4 @@
 - [`Style an element's shadow DOM`](https://polymer-library.polymer-project.org/2.0/docs/devguide/style-shadow-dom)
 - [`lit-element`](https://lit-element.polymer-project.org/)
 - [`lit-html`](https://lit-html.polymer-project.org/)
+- [`lit-html templates from zero to hero`](https://dev.to/julcasans/lit-html-templates-from-zero-to-hero-2afm)
