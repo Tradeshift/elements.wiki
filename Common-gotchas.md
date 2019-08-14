@@ -2,3 +2,23 @@
    For a `Boolean` property to be configurable from markup, it must `default` to `false`. If it defaults to true, you cannot set it to false from markup, since the presence of the attribute, with or without a value, equates to true. This is the standard behavior for attributes in the web platform.
 
   If this behavior doesn't fit your use case, you can use a string-valued or number-valued attribute instead.
+
+* ### Adding HTML text input in storybook knobs
+1. Create `text` type input:
+    
+   ```js
+    const content = text('content', '<h1>Content Title</h1>');
+  
+2. Set `escapeHTML` to `false` in `withKnobs` decorator:
+
+    ```js
+    .addDecorator(withKnobs({escapeHTML: false}))
+
+3. Pass the variable like `html([content])` to parse the string in `lit-html`:
+
+    ```js
+     return html`
+       <ts-card ?rtl="${rtl}"  type="${type}" size="${size}" orientation="${orientation}">
+         ${html([content])}
+       </ts-card>
+      `;
