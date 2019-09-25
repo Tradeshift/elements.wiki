@@ -41,3 +41,6 @@
 
 ## Keyboard support: 
 * How might a power user interact with your component / interface?
+
+## Other:
+* How does your component truncate text or numbers when there isn't enough space to show everything? (i18n.js truncate-numbers library, ellipsis for text, show it all in a tooltip on hover, etc.)
