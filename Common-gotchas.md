@@ -22,3 +22,14 @@
          ${html([content])}
        </ts-card>
       `;
+
+* ### Add reflect: true for all properties
+
+  If you set the value of an attribute like this:
+
+  ```js
+   const el = document.createElement('ts-list-item');
+   el.title = 'Sample title';
+   el.disabled = boolean('disabled', false);
+  ```
+  then the changes wouldn't show up in the html!
