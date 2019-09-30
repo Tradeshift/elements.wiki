@@ -3,4 +3,4 @@
 - [`lit-element`](https://lit-element.polymer-project.org/)
 - [`lit-html`](https://lit-html.polymer-project.org/)
 - [`lit-html templates from zero to hero`](https://dev.to/julcasans/lit-html-templates-from-zero-to-hero-2afm)
-- [How to combine Web Components with Storybook](https://medium.com/storybookjs/how-to-combine-web-components-with-storybook-a-match-made-in-heaven-9d9939eedc76)
+- [`How to combine Web Components with Storybook`](https://medium.com/storybookjs/how-to-combine-web-components-with-storybook-a-match-made-in-heaven-9d9939eedc76)
