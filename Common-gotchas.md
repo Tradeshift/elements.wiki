@@ -33,3 +33,16 @@
    el.disabled = boolean('disabled', false);
   ```
   then the changes wouldn't show up in the html!
+
+
+* ### Pass data to the event handler 
+
+  If you want to dynamically generate template and having a event listener:
+
+  ```js
+  /* eslint-disable lit/no-template-bind */
+  return html`
+     <button @click="${() => this.tabClickHandler(tab, index)}"></button>
+  `;
+  /* eslint-enable */
+  ```
